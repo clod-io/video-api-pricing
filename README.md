@@ -35,6 +35,7 @@ Per-second prices for video models on [CLōD](https://clod.io/?utm_source=github
 | Vidu Q3 Pro Fast | `clod/vidu-q3-pro-fast` | Not offered | $0.063 | $0.078 | Not offered | `https://api.clod.io/v1/videos` |
 | Vidu Q3 Turbo | `clod/vidu-q3-turbo` | Not offered | $0.063 | $0.068 | Not offered | `https://api.clod.io/v1/videos` |
 | Vidu Q4 | `clod/vidu-q4` | Not offered | $0.083 | $0.083 | $0.332 | `https://api.clod.io/v1/videos` |
+| LTX 2.5 | `clod/ltx-2p5` | Not offered | $0.040 | $0.040 | Not offered | `https://api.clod.io/v1/videos` |
 
 Notes:
 

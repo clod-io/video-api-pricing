@@ -315,6 +315,18 @@
         "2k": 0.166
       },
       "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "LTX 2.5",
+      "model_id": "clod/ltx-2p5",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.04,
+        "1080p": 0.04,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
     }
   ]
 }
