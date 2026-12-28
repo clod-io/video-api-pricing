@@ -1,0 +1,320 @@
+{
+  "name": "CLōD video API pricing per second by resolution",
+  "currency": "USD",
+  "unit": "second of output video",
+  "last_checked": "2026-12-28",
+  "source": "https://app.clod.io/models.json",
+  "note": "null means the model is not offered at that resolution on CLōD. Compare prices at the same resolution.",
+  "models": [
+    {
+      "model": "Seedance 2.6",
+      "model_id": "clod/dreamina-seedance-2-6-261215",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.253,
+        "1080p": 0.625,
+        "4k": 1.008
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Seedance 2.6 Flash",
+      "model_id": "clod/dreamina-seedance-2-6-flash-261215",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.166,
+        "1080p": 0.414,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Seedance 2.5",
+      "model_id": "clod/dreamina-seedance-2-5-260628",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.239,
+        "1080p": 0.589,
+        "4k": 0.946
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Seedance 2.5 Flash",
+      "model_id": "clod/dreamina-seedance-2-5-flash-261115",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.156,
+        "1080p": null,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Seedance 2.0",
+      "model_id": "clod/dreamina-seedance-2-0-260128",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.156,
+        "1080p": 0.388,
+        "4k": 0.805
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Seedance 2.0 Fast",
+      "model_id": "clod/dreamina-seedance-2-0-fast-260128",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.122,
+        "1080p": null,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Seedance 2.0 Mini",
+      "model_id": "clod/dreamina-seedance-2-0-mini-260615",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.078,
+        "1080p": null,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Seedance 1.0 Pro",
+      "model_id": "clod/seedance-1-0-pro",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.055,
+        "1080p": null,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Seedance 1.0 Pro Fast",
+      "model_id": "clod/seedance-1-0-pro-fast-251015",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.022,
+        "1080p": null,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Kling 4.0",
+      "model_id": "clod/kling-4p0",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.146,
+        "1080p": 0.219,
+        "4k": 0.569
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Kling 4.0 Flash",
+      "model_id": "clod/kling-4p0-flash",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.088,
+        "1080p": null,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Kling 4.5 Preview",
+      "model_id": "clod/kling-4p5-preview",
+      "usd_per_second": {
+        "480p": 0.069,
+        "720p": null,
+        "1080p": 0.258,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Veo 3.1",
+      "model_id": "clod/google-veo-3-1",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.414,
+        "1080p": 0.414,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Veo 3.1 Fast",
+      "model_id": "clod/google-veo-3-1-fast",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.104,
+        "1080p": 0.125,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Veo 3.1 Lite",
+      "model_id": "clod/google-veo-3-1-lite",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.052,
+        "1080p": 0.083,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "MiniMax H3",
+      "model_id": "clod/minimax-h3",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.058,
+        "1080p": null,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {
+        "540p": 0.058,
+        "2k": 0.094
+      },
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "MiniMax H3 Lite",
+      "model_id": "clod/minimax-h3-lite",
+      "usd_per_second": {
+        "480p": 0.04,
+        "720p": 0.04,
+        "1080p": null,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "MiniMax H3 Highspeed",
+      "model_id": "clod/minimax-h3-highspeed",
+      "usd_per_second": {
+        "480p": 0.06,
+        "720p": 0.06,
+        "1080p": null,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Wan 3.0",
+      "model_id": "clod/wan3p0-video",
+      "usd_per_second": {
+        "480p": 0.044,
+        "720p": 0.088,
+        "1080p": 0.175,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "HappyWan",
+      "model_id": "clod/happywan",
+      "usd_per_second": {
+        "480p": 0.043,
+        "720p": 0.086,
+        "1080p": 0.171,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Wan 2.2 TI2V 5B",
+      "model_id": "clod/wan2p2-ti2v-5b",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.03,
+        "1080p": null,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Vidu Q3 Pro",
+      "model_id": "clod/vidu-q3-pro",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.104,
+        "1080p": 0.125,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {
+        "540p": 0.047
+      },
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Vidu Q3 Pro Fast",
+      "model_id": "clod/vidu-q3-pro-fast",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.063,
+        "1080p": 0.078,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {},
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Vidu Q3 Turbo",
+      "model_id": "clod/vidu-q3-turbo",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.063,
+        "1080p": 0.068,
+        "4k": null
+      },
+      "other_tiers_usd_per_second": {
+        "540p": 0.037
+      },
+      "endpoint": "https://api.clod.io/v1/videos"
+    },
+    {
+      "model": "Vidu Q4",
+      "model_id": "clod/vidu-q4",
+      "usd_per_second": {
+        "480p": null,
+        "720p": 0.083,
+        "1080p": 0.083,
+        "4k": 0.332
+      },
+      "other_tiers_usd_per_second": {
+        "540p": 0.047,
+        "2k": 0.166
+      },
+      "endpoint": "https://api.clod.io/v1/videos"
+    }
+  ]
+}
